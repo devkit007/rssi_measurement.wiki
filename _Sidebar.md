@@ -1,1 +1,1 @@
-[Home](https://github.com/devkit007/rssi_measurement/wiki)
+* [Home](https://github.com/devkit007/rssi_measurement/wiki)
